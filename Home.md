@@ -3,7 +3,7 @@ This project is a fully automatic can crusher based on the microcontroller ATmeg
 ![](https://github.com/jaimedantas/Automatic-Can-Crusher-Arduino/blob/master/project.png)
 
 There are a relay bank for switching the hydraulic cylinders. 
-###The figure below shows the Arduino and circuit used
+###The figure below shows the Arduino and the circuit used
 
 ![](https://github.com/jaimedantas/Automatic-Can-Crusher-Arduino/blob/master/arduino.png)
 
